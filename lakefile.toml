@@ -1,0 +1,34 @@
+name = "QuantumMachineLearning"
+keywords = [
+  "lean4",
+  "mathlib",
+  "qatlib",
+  "formal-verification",
+  "formal-mathematics",
+  "quantum-computing",
+  "quantum-machine-learning",
+  "generalization",
+  "trainability",
+]
+defaultTargets = ["QuantumMachineLearning", "QuantumMachineLearningTests"]
+platformIndependent = true
+allowNonModules = true
+
+[leanOptions]
+autoImplicit = false
+
+[[require]]
+name = "Qatlib"
+git = "https://github.com/quantum-atlas-ai/qatlib.git"
+rev = "70cd56c9acc34b252bae8bc44fa8ed7329d655c2"
+
+[[lean_lib]]
+name = "QuantumMachineLearning"
+globs = ["QuantumMachineLearning", "QuantumMachineLearning.+"]
+leanOptions = { warningAsError = true }
+
+[[lean_lib]]
+name = "QuantumMachineLearningTests"
+srcDir = "verification"
+globs = ["QuantumMachineLearningTests", "QuantumMachineLearningTests.+"]
+leanOptions = { warningAsError = true }

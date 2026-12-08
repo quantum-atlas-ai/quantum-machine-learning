@@ -1,0 +1,2 @@
+# Use the same checkout bytes for text sources on Windows and Unix.
+* text=auto eol=lf
