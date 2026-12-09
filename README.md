@@ -52,6 +52,10 @@ lake build
 
 `lake build` 编译库 `QuantumMachineLearning` 和 `verification/` 下的严格消费者。两个目标都以 `warningAsError = true` 编译。`AxiomAudit` 在编译期检查库内每条定理的公理依赖，只允许 `propext`、`Classical.choice` 和 `Quot.sound`。
 
+## 远程验证（可选）
+
+小型完整模块闭包可使用 [Qatlib Lean Verification](https://lean-lsp.qatlas.chenzhaoyun.com) 做远程构建与独立公理审计。按[共享指南](https://github.com/quantum-atlas-ai/qatlib-tools/blob/main/docs/verification.md#remote-verifier)比较本仓 Qatlib `rev` 与服务 `/healthz` 的实际 revision，只有一致才提交。只有 `passed` 且诊断含 `AXIOM_AUDIT_OK` 才算通过；远程结果不替代上述全量构建与本仓 CI。
+
 ## 依赖
 
 依赖公开库 [Qatlib](https://github.com/quantum-atlas-ai/qatlib)，提交由 `lake-manifest.json` 锁定；Qatlib 带来 Mathlib 与 Physlib `v4.35.0`，另有两个模块直接 import Physlib 的 `QuantumInfo`。Lean 为 `v4.35.0`。
