@@ -524,6 +524,9 @@ example (k : ℕ)
 #print axioms stateSketch_indexed_cpp_phase_gates
 #print axioms stateSketch_nested_cpp_indexed_phase_gates
 #print axioms stateSketch_nested_inner_projector_gates
+#print axioms stateSketchOuterFrameGate_unitary
+#print axioms stateSketch_outer_rangeProjector_basis
+#print axioms stateSketch_outer_cpp_projector_basis
 #print axioms stateSketchComputationalInputGate_prepares
 #print axioms stateSketchComputationalTargetGate_prepares
 #print axioms HierarchicalSamples.stateSketch_nested_computational_retained_accuracy
