@@ -57,7 +57,17 @@ references from comments. The proofs are unchanged.
      take the examples of this batch out of three consumer files that also cover
      modules outside this repository; their statements are unchanged.
 
-Outside comments, every exported file equals the source file after the
-module-path and namespace rename, byte for byte. Namespaces that do not start
-with one of the replaced prefixes keep their original names, for example
-Qatlib.PathIQPTraining, Qatlib.QuantumParameterGeneration, NOPE and ShortPath.
+Outside comments, every exported file in the two batches above equals the
+source file after the module-path and namespace rename, byte for byte.
+Namespaces that do not start with one of the replaced prefixes keep their
+original names, for example Qatlib.PathIQPTraining,
+Qatlib.QuantumParameterGeneration, NOPE and ShortPath.
+
+3. Outer-projector follow-up.
+
+   Source: commit fe6329b4396c0d2dc769658f47a49bfb58d6bba1 of the same
+   repository. The three public statement types are retained.
+
+   The proof repair uses the inverse address equivalence for the data zero
+   address, explicit range witnesses, and the repository's public namespace.
+   A targeted CI step checks the affected module before the full build.
