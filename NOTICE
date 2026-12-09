@@ -71,3 +71,5 @@ Qatlib.QuantumParameterGeneration, NOPE and ShortPath.
    The proof repair uses the inverse address equivalence for the data zero
    address, explicit range witnesses, and the repository's public namespace.
    A targeted CI step checks the affected module before the full build.
+   StateSketchOuterProjectorRegression.lean independently restates all three
+   public statement types in the strict consumer library.

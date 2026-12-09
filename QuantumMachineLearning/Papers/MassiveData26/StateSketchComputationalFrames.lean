@@ -294,7 +294,7 @@ private theorem stateSketch_outerRight_column (n : ℕ) (i : Unit) :
       Ket ((forrelationAddressEquiv n).symm (ZeroStr n)) := by
     funext j
     have he : (forrelationAddressEquiv n) j = ZeroStr n ↔
-        j = (forrelationAddressEquiv n).symm (ZeroStr n) := (forrelationAddressEquiv n).eq_symm_apply
+        j = (forrelationAddressEquiv n).symm (ZeroStr n) := (forrelationAddressEquiv n).eq_symm_apply.symm
     simp only [relabelState, Equiv.symm_symm, he]
   change _ = ApplyGate (stateSketchOuterFrameGate n true)
     (Ket (false, false, false, (forrelationAddressEquiv n).symm (ZeroStr n)))
@@ -325,6 +325,9 @@ theorem stateSketch_outer_rangeProjector_basis (n : ℕ) (right : Bool) :
         cases h
         exact ⟨rfl, rfl, rfl⟩
       · rintro ⟨ha, hb, hc⟩
+        change a = false at ha
+        change b = false at hb
+        change c = false at hc
         subst a
         subst b
         subst c
@@ -343,6 +346,10 @@ theorem stateSketch_outer_rangeProjector_basis (n : ℕ) (right : Bool) :
         cases h
         exact ⟨rfl, rfl, rfl, rfl⟩
       · rintro ⟨ha, hb, hc, hd⟩
+        change a = false at ha
+        change b = false at hb
+        change c = false at hc
+        change i = (forrelationAddressEquiv n).symm (ZeroStr n) at hd
         subst a
         subst b
         subst c

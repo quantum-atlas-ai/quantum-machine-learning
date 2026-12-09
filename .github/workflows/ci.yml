@@ -59,7 +59,7 @@ jobs:
       - name: Fetch the prebuilt outputs of Mathlib, Physlib and Qatlib
         run: lake exe get_cache
       - name: Check the migrated outer-projector proofs
-        run: lake build QuantumMachineLearning.Papers.MassiveData26.StateSketchComputationalFrames
+        run: lake build QuantumMachineLearningTests.StateSketchOuterProjectorRegression
       - name: Build the libraries and the strict consumers
         run: lake build
       - name: Save Lean build artifacts
