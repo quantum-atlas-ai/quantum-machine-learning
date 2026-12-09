@@ -7,7 +7,7 @@
 
 [English](README.en.md)
 
-量子机器学习研究线的 Lean 4 形式化：混合量子–经典编码器与非对易数据重上传编码器的泛化界和下界、有限测量下的专家路由与风险校准、专家融合的样本复杂度与共享容量、量子玻尔兹曼机训练保证的各个核心，以及可训练性、储层计算和量子核的单独证书。本仓放 Lean 代码和一份简要的[形式化笔记](docs/formalization.md)；研究记录、证明草稿与论文另行维护。
+量子机器学习研究线的 Lean 4 形式化：混合量子–经典编码器与非对易数据重上传编码器的泛化界和下界、有限测量下的专家路由与风险校准、专家融合的样本复杂度与共享容量、量子玻尔兹曼机训练保证的各个核心，以及可训练性、储层计算和量子核的单独证书。另含特征披露下的学习分离形式化接口、量子参数生成的压缩与去量子化边界、极端 Forrelation 的经典流式空间复杂度、随机带标签热态采样、短路径优化的稀疏图分离，以及四篇文献的形式化：NOPE 样本空间下界与 Forrelation 查询下界、从实验中学习的量子优势、噪声量子实验的信息界、共享拷贝块上的经验检验。本仓放 Lean 代码和一份简要的[形式化笔记](docs/formalization.md)；研究记录、证明草稿与论文另行维护。
 
 ## 内容
 
@@ -26,6 +26,16 @@
 | 量子储层计算的记忆容量 | `QuantumMachineLearning.QuantumReservoirMemoryLearning` | 固定输入词上记忆任务与乘积任务损失的精确有理分离 |
 | 损失集中 | `QuantumMachineLearning.TrainabilityConcentration` | 有限原子空间上的中心化常数 8 尾界 |
 | 路径 IQP 的可训练性 | `QuantumMachineLearning.PathIQPTraining` | 局部矩恒等式与边余弦坐标的精确恢复 |
+| 特征披露下的学习分离 | `QuantumMachineLearning.AlignedDiscreteLogLearning` | 精确有限披露模型、统一随机多项式时间纸带算法、预测博弈与可忽略误差、真实与理想训练转录、总体准确率、独立验证集中、放大循环离散对数恢复 |
+| 量子参数生成 | `QuantumMachineLearning.QuantumParameterGeneration` | 由计数层得到的精度障碍、积自旋核与配对记录律、带认证算术与物理可行性的配对采样、稀疏覆盖、去量子化、经典模拟、测量数复杂度、核诊断 |
+| 经典数据流上的极端 Forrelation | `QuantumMachineLearning.ExtremalForrelationStream` | 两位精确恢复、一位成功界、带标签校准、二维下五遍一位见证 |
+| 随机带标签热态采样 | `QuantumMachineLearning.ThermalSamplingAdvantage` | 端点条件态误差、完整 CQ 矩阵、路径到标签的分组 |
+| 截断势与稀疏图分离 | `QuantumMachineLearning.ShortPath` | 离散截断势、固定时钟、平衡切片上的稀疏图分离 |
+| NOPE 样本空间下界与 Forrelation 查询下界（arXiv:2604.07639v2） | `QuantumMachineLearning.Papers.MassiveData26` | NOPE 模型与资源算术、化为有界查询树的 NOPE 模拟器、动态 NOPE、Forrelation 查询下界、态草图、层级数据与流式程序、源定理的陈述库 |
+| 从实验中学习（arXiv:2112.00778v1） | `QuantumMachineLearning.Papers.LearningExperiments21` | 过程学习器及其样本下界、主成分预测任务、记忆学习树、隐符号 Pauli 备选假设、定理 1–3 的陈述库 |
+| 信息界（arXiv:2101.02464v2） | `QuantumMachineLearning.Papers.InformationBounds21` | 成对 Bell 实验的 Born 律、两拷贝幅度估计、Pauli 估计器与拷贝数、可测自适应转录、点函数识别、定理 1–3 的陈述库 |
+| 共享拷贝块上的检验（arXiv:2011.10908v1） | `QuantumMachineLearning.Papers.ImprovedQuantumData20` | 拷贝块检验、成对假设选择、子集阈值探针、离线阈值判定、自适应阈值搜索及其输出律 |
+| 四个概念模块 | `QuantumMachineLearning.Concepts` | 全变差作为单侧亏量、格点球与锥噪声界、有理核特征、变换的秩界 |
 
 各模块核验的内容与未形式化的边界见[形式化笔记](docs/formalization.md)。
 
