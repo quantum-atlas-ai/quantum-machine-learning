@@ -295,7 +295,8 @@ private theorem stateSketch_outerRight_column (n : ℕ) (i : Unit) :
     funext j
     have he : (forrelationAddressEquiv n) j = ZeroStr n ↔
         j = (forrelationAddressEquiv n).symm (ZeroStr n) := (forrelationAddressEquiv n).eq_symm_apply.symm
-    simp only [relabelState, Equiv.symm_symm, he]
+    simp only [relabelState, Equiv.symm_symm, Function.comp_apply,
+      Qatlib.Foundations.PureStateMath.Ket, he]
   change _ = ApplyGate (stateSketchOuterFrameGate n true)
     (Ket (false, false, false, (forrelationAddressEquiv n).symm (ZeroStr n)))
   simp only [stateSketchOuterFrameGate, ite_true, ← tensorState_ket_ket, applyGate_tensorGate,
